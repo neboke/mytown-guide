@@ -1,0 +1,35 @@
+{
+  "title": { "ja": "金沢ミュージアムガイド（サンプル）", "en": "Kanazawa Museum Guide (Sample)" },
+  "subtitle": { "ja": "MyTown Guide のサンプルデータ", "en": "Sample data for MyTown Guide" },
+  "description": {
+    "ja": "金沢市が公開しているオープンデータ「観光施設一覧」から作った、MyTown Guide の見本です。自分の町のデータに差し替えて使ってください。",
+    "en": "A sample built from the City of Kanazawa's open data on tourist facilities. Replace it with data about your own town."
+  },
+  "languages": ["ja", "en"],
+  "defaultLanguage": "ja",
+  "map": { "center": [36.5615, 136.6585], "zoom": 14, "tiles": "osm" },
+  "categories": [
+    { "id": "art", "label": { "ja": "美術・建築", "en": "Art & Architecture" }, "color": "#9b2c5f", "icon": "🎨" },
+    { "id": "literature", "label": { "ja": "文学・思想", "en": "Literature & Thought" }, "color": "#2b6cb0", "icon": "📖" },
+    { "id": "history", "label": { "ja": "歴史・暮らし", "en": "History & Daily Life" }, "color": "#975a16", "icon": "🏯" },
+    { "id": "craft", "label": { "ja": "ものづくり・創作", "en": "Crafts & Creation" }, "color": "#276749", "icon": "🪡" }
+  ],
+  "notice": {
+    "ja": "これは見本です。施設の情報は公開時点のオープンデータをそのまま使っており、現地では確認していません。お出かけの前に各施設の公式サイトをご確認ください。",
+    "en": "This is a sample. Facility details come straight from open data and have not been checked on site. Please check each facility's official website before visiting."
+  },
+  "about": {
+    "ja": "このガイドは、中高生が自分の町の観光情報を世界に発信するためのオープンソースアプリ「MyTown Guide」の見本です。スポットの情報は金沢市のオープンデータ、コースと写真のかわりのイラストは MyTown Guide プロジェクトが作りました。",
+    "en": "This guide is a sample of MyTown Guide, an open-source app that helps teenagers share information about their own towns with the world. Spot information comes from the City of Kanazawa's open data; the routes and illustrations were made by the MyTown Guide project."
+  },
+  "credits": [
+    {
+      "label": { "ja": "スポット情報: 金沢市「観光施設一覧」（石川県オープンデータカタログ, CC BY）を加工して作成", "en": "Spot data: adapted from \"Tourist Facilities\" by the City of Kanazawa (Ishikawa Open Data Catalog, CC BY)" },
+      "url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172014-tourism"
+    },
+    {
+      "label": { "ja": "コース・イラスト: MyTown Guide プロジェクト（CC0 1.0）", "en": "Routes and illustrations: MyTown Guide project (CC0 1.0)" },
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+    }
+  ]
+}

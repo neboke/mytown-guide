@@ -1,0 +1,15 @@
+{
+  "name": "金沢ミュージアムガイド（サンプル）",
+  "short_name": "MyTown Guide",
+  "description": "MyTown Guide のサンプル。自分の町のデータに差し替えて使う",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a365d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

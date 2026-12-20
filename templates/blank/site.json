@@ -1,0 +1,23 @@
+{
+  "title": { "ja": "〇〇町ガイド", "en": "〇〇 Town Guide" },
+  "subtitle": { "ja": "〇〇町を紹介する地元のチーム", "en": "Made by a local team" },
+  "description": {
+    "ja": "〇〇町の見どころを、地元に住む私たちが紹介します。",
+    "en": "Local students introduce the highlights of 〇〇 Town."
+  },
+  "languages": ["ja", "en"],
+  "defaultLanguage": "ja",
+  "map": { "center": [35.681236, 139.767125], "zoom": 14, "tiles": "osm" },
+  "categories": [
+    { "id": "nature", "label": { "ja": "自然", "en": "Nature" }, "color": "#276749", "icon": "🌳" },
+    { "id": "history", "label": { "ja": "歴史", "en": "History" }, "color": "#975a16", "icon": "🏯" },
+    { "id": "food", "label": { "ja": "食べもの", "en": "Food" }, "color": "#c05621", "icon": "🍙" }
+  ],
+  "about": {
+    "ja": "このガイドについての説明を書きます。",
+    "en": "Write about this guide here."
+  },
+  "credits": [
+    { "label": { "ja": "地図・写真などの出典をここに書きます", "en": "Write your sources here" } }
+  ]
+}
