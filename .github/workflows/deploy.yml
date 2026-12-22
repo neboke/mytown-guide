@@ -20,6 +20,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.pages.outputs.enabled }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,13 +35,28 @@ jobs:
         run: npm test
       - name: ビルド（型の検査を含む）
         run: npm run build
-      - uses: actions/upload-pages-artifact@v3
+      # Pages がまだ無効（テンプレートから作った直後など）なら、公開だけを飛ばす。
+      # 検査とテストの結果は、公開の設定をしていなくても緑／赤で確かめられる。
+      - name: GitHub Pages が有効か確かめる
+        id: pages
         if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages")
+          if [ "$code" = "404" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::検査は完了しました。公開はしていません（Settings → Pages で Source を GitHub Actions にすると公開されます）"
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.enabled == 'true'
         with:
           path: dist
 
   deploy:
-    if: github.event_name != 'pull_request'
+    if: needs.build.outputs.pages == 'true'
     needs: build
     runs-on: ubuntu-latest
     environment:
